@@ -1,0 +1,103 @@
+# 📊 Customer Purchase Prediction
+
+## 🚀 Project Overview
+
+This project analyzes customer data to predict whether a customer will purchase a product or service based on their demographic and behavioral information.
+
+---
+
+## 🎯 Objective
+
+To classify customers into:
+
+* **Will Purchase**
+* **Will Not Purchase**
+
+---
+
+## 📂 Dataset
+
+* Bank Marketing Dataset
+* Source: UCI Machine Learning Repository
+* File used: `bank.csv`
+
+---
+
+## 🛠️ Tools & Libraries
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Scikit-learn
+
+---
+
+## ⚙️ Approach
+
+* Loaded and explored the dataset
+* Converted categorical data into numerical format
+* Split data into training and testing sets
+* Built classification models to make predictions
+
+---
+
+## 📈 Results
+
+* Achieved good prediction accuracy
+* Compared different approaches to improve performance
+
+---
+
+## 📊 Visualizations
+
+* Feature importance graph
+* ROC curve
+* Model comparison
+
+---
+
+## ▶️ How to Run
+
+### 1. Install dependencies
+
+```
+pip install pandas numpy matplotlib scikit-learn
+```
+
+### 2. Run the project
+
+```
+python task3.py
+```
+
+---
+
+## 📁 Project Structure
+
+```
+PRODIGY_DS_03/
+│── Data/
+│   └── bank.csv
+│── task3.py
+│── README.md
+```
+
+---
+
+## 💡 Key Learnings
+
+* Data preprocessing techniques
+* Handling categorical variables
+* Model evaluation methods
+* Visualization of results
+
+---
+
+## 👨‍💻 Author
+
+Shubham Hadkar
+
+---
+
+⭐ If you like this project, feel free to star the repository!
